@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz — DigiLit</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">DigiLit</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="topics.html">Topics</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="topics.html">Topics</a>
+    <a href="quiz.html">Quiz</a>
+  </div>
+
+  <div class="page-header">
+    <h1>Test Your <span class="accent">Knowledge</span></h1>
+    <p>10 questions on digital literacy fundamentals.</p>
+  </div>
+
+  <div class="quiz-container">
+    <div class="quiz-progress">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <span id="progressText">Question 1 of 10</span>
+    </div>
+
+    <div id="quizBox">
+      <!-- Rendered by JS -->
+    </div>
+
+    <div id="resultBox" class="result-box hidden">
+      <div class="result-icon" id="resultIcon"></div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultScore"></p>
+      <p id="resultMsg"></p>
+      <div class="result-actions">
+        <button class="btn-primary" onclick="restartQuiz()">Try Again</button>
+        <a href="topics.html" class="btn-secondary">Review Topics</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 DigiLit. Built to inform, not to sell.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="topics.html">Topics</a>
+      <a href="quiz.html">Quiz</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
